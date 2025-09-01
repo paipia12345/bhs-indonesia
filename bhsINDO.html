@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Perempuan & Kesetaraan di Dunia Teknologi</title>
+<style>
+  :root{
+    --bg:#f6f9ff;
+    --card:#ffffff;
+    --ink:#0c1635;
+    --ink-soft:#506086;
+    --accent:#2f66ff;
+    --muted:#e6edff;
+    --radius:18px;
+    --shadow:0 6px 20px rgba(12,22,53,.08);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1100px;margin:0 auto;padding:18px 18px 80px}
+  /* Top bar */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    background:rgba(246,249,255,.85);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--muted);
+    padding:10px 18px;margin:0 -18px 24px;border-radius:0 0 14px 14px;
+  }
+  .brand{font-weight:700;letter-spacing:.2px}
+  .nav{display:flex;gap:12px;flex-wrap:wrap}
+  .nav a{
+    display:inline-block;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid var(--muted);
+    box-shadow:var(--shadow);font-weight:600
+  }
+  /* Sections */
+  h2.section-title{
+    text-align:center;margin:14px 0 18px;font-size:28px;line-height:1.2;
+  }
+  .grid-3{
+    display:grid;gap:18px;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  .grid-2-1{
+    display:grid;gap:18px;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  @media (max-width:980px){
+    .grid-3,.grid-2-1{grid-template-columns:1fr}
+  }
+  .card{
+    background:var(--card);border-radius:var(--radius);
+    border:1px solid var(--muted);
+    padding:18px;box-shadow:var(--shadow)
+  }
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0;color:var(--ink-soft)}
+  .pill{
+    display:inline-flex;gap:8px;align-items:center;
+    font-size:12px;font-weight:700;letter-spacing:.3px;text-transform:uppercase;
+    color:#3b4a78;background:#edf2ff;border:1px dashed #cbd8ff;
+    padding:6px 10px;border-radius:999px;margin-bottom:10px
+  }
+  /* Highlight box for conclusion */
+  .conclusion{
+    background:#eaf0ff;border:1px solid #cbd8ff;color:#20305e;
+    border-radius:22px;padding:20px;margin-top:6px;box-shadow:var(--shadow)
+  }
+  .note{
+    margin-top:10px;background:#fff;border:1px solid var(--muted);border-radius:14px;padding:12px
+  }
+  /* Footer/refs */
+  ol.refs{margin:8px 0 0;padding-left:22px}
+  ol.refs li{margin:6px 0}
+  .footer-space{height:16px}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Topbar -->
+    <div class="topbar">
+      <div class="brand">Perempuan & Kesetaraan di Dunia Teknologi</div>
+      <nav class="nav">
+        <a href="#teks-kampanye">Teks kampanye</a>
+        <a href="#kesimpulan">Kesimpulan</a>
+        <a href="#daftar-pusaka">Daftar Pusaka</a>
+      </nav>
+    </div>
+
+    <!-- 3 cards up top -->
+    <div class="grid-3" aria-label="Top Highlights">
+      <article class="card">
+        <h3>Akses pendidikan dan informasi</h3>
+        <p>Perluasan akses belajar teknologi yang inklusif—kelas gratis, mentor, dan materi berbahasa Indonesia—membuka jalan bagi lebih banyak perempuan. Kampanye mendorong sekolah & komunitas untuk meniadakan bias dan memberi ruang aman untuk eksplorasi.</p>
+      </article>
+      <article class="card">
+        <h3>Mendorong kewirausahaan perempuan</h3>
+        <p>Teknologi memberdayakan pelaku usaha perempuan: platform daring, pembayaran digital, hingga analitik sederhana. Dukungan modal mikro, pelatihan, dan jejaring bisnis harus mudah diakses agar perempuan dapat tumbuh sebagai founder dan inovator.</p>
+      </article>
+      <article class="card">
+        <h3>Teknologi dan kesehatan perempuan</h3>
+        <p>Inovasi digital membantu pemantauan kesehatan reproduksi, akses layanan, dan edukasi. Aplikasi yang beretika dan aman data memastikan perempuan dapat mengambil keputusan berbasis informasi tanpa takut disalahgunakan.</p>
+      </article>
+    </div>
+
+    <h2 id="teks-kampanye" class="section-title">Teks Kampanye</h2>
+    <div class="grid-2-1">
+      <article class="card">
+        <span class="pill">ⓘ Pernyataan Pendapat</span>
+        <h3>Pernyataan Pendapat</h3>
+        <p><strong>Perempuan memiliki hak dan kemampuan yang setara untuk berpartisipasi dan memimpin dalam dunia teknologi.</strong> Setiap perempuan berhak mendapatkan kesempatan yang sama untuk berkembang, berinovasi, dan memberikan dampak positif bagi kemajuan bangsa dalam revolusi digital yang sedang berlangsung.</p>
+      </article>
+
+      <article class="card">
+        <span class="pill">✚ Argumentasi</span>
+        <h3>Argumentasi</h3>
+        <p><strong>Pertama,</strong> penelitian menunjukkan bahwa tim yang beragam gender menghasilkan solusi yang lebih inovatif dan komprehensif. <strong>Kedua,</strong> banyak perempuan pionir teknologi—dari Ada Lovelace dan Grace Hopper—telah membuktikan kontribusi luar biasa. <strong>Ketiga,</strong> ekosistem yang setara gender dalam teknologi akan mendorong pertumbuhan ekonomi berkelanjutan.</p>
+      </article>
+
+      <article class="card">
+        <span class="pill">✔ Penegasan Ulang</span>
+        <h3>Penegasan Ulang</h3>
+        <p><strong>Oleh karena itu,</strong> kita harus bersama-sama memperjuangkan lingkungan teknologi yang inklusif dan setara. Setiap perempuan berhak belajar, bekerja, berkembang, dan memimpin dengan aman serta tanpa hambatan gender. <strong>Mari bersama-sama menyuarakan yang benar—</strong>benar mewakili potensi manusia.</p>
+      </article>
+    </div>
+
+    <h2 id="kesimpulan" class="section-title">Kesimpulan</h2>
+    <div class="conclusion">
+      <p>Berdasarkan hasil pengamatan dan referensi, tantangan kesetaraan gender di dunia teknologi masih nyata—mulai dari stereotip, kesenjangan upah, hingga pelecehan. Meski begitu, tren partisipasi perempuan meningkat seiring munculnya program beasiswa, komunitas belajar, dan kebijakan anti-diskriminasi di kampus maupun industri. Perubahan hanya akan berdampak luas jika disertai komitmen lintas pihak: pendidikan yang inklusif, perekrutan dan promosi yang adil, kebijakan kerja ramah keluarga, serta budaya kerja yang aman.</p>
+      <div class="note">
+        <p><em>Mari bersama-sama</em> untuk menciptakan ekosistem teknologi yang adil dan inklusif. Dukung perempuan dalam teknologi: ciptakan keamanan, akses, dan jejaring; bangun dukungan mentor; sediakan kebijakan kerja yang fleksibel; rayakan karya dan kepemimpinan perempuan.</p>
+      </div>
+    </div>
+
+    <h2 id="daftar-pusaka" class="section-title">Daftar Pusaka</h2>
+    <div class="card">
+      <ol class="refs">
+        
+        <li>
+          <a href="https://kutub.co/workshop-empowerher-eni-widiyanti-tekankan-pentingnya-peran-perempuan-dalam-dunia-digital/" target="_blank" rel="noopener">UN Women – Digital Library: Publications on Gender & Technology</a>
+        </li>
+        <li>
+          <a href="https://kutub.co/pentingnya-menciptakan-ruang-digital-yang-aman-untuk-perempuan/" target="_blank" rel="noopener">UNESCO – Closing Gender Gaps in STEM</a>
+        </li>
+      </ol>
+      <div class="footer-space"></div>
+    </div>
+  </div>
+
+  <!-- Smooth scroll (native CSS works; this ensures older browsers behave) -->
+  <script>
+    document.querySelectorAll('.nav a').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id=a.getAttribute('href');
+        if(id.startsWith('#')){
+          e.preventDefault();
+          document.querySelector(id)?.scrollIntoView({behavior:'smooth',block:'start'});
+          history.pushState(null,'',id);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
